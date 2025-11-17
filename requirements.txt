@@ -1,0 +1,15 @@
+# ===== Core Dependencies =====
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+
+# ===== Hugging Face Ecosystem =====
+diffusers
+transformers
+accelerate
+safetensors
+huggingface-hub
+
+pandas
+openpyxl
+Pillow
